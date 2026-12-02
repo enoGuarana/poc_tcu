@@ -1,2 +1,6 @@
-langchain
-langchain-openai
+streamlit
+plotly
+pandas
+bandit
+pylint
+safety
