@@ -46,7 +46,7 @@ Requer Python 3.8 ou superior.
 ```bash
 git clone https://github.com/enoGuarana/poc_tcu
 cd poc_tcu
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scriptsctivate
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
